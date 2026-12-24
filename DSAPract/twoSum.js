@@ -6,8 +6,8 @@ for (let i = 0; i < arr.length; i++) {
   let complement = target - arr[i];
 
   if (map.has(complement)) {
-    console.log([map.get(complement), i]); // will give index of two element
-    console.log([complement, arr[i]]); // it will show element
+    //console.log([map.get(complement), i]); // will give index of two element
+    console.log([complement, arr[i]]); // it will show element value which sum is equal to target value
   }
   map.set(arr[i], i);
 }
