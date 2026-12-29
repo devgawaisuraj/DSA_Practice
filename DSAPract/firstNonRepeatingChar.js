@@ -1,3 +1,4 @@
+// Find the first non-repeating character in a string.
 function firstNonRepeating(str1) {
   let frequency = {};
   for (let i = 0; i < str1.length; i++) {
